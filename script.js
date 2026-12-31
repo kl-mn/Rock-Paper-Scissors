@@ -7,25 +7,6 @@ function getComputerChoice(){
     else return "paper";
 }
 
-// function playRound(humanChoice, computerChoice){
-//     let hc=humanChoice.toLowerCase();
-//     let cc=computerChoice.toLowerCase();
-//     console.log("Your Choice: "+hc);
-//     console.log("Computer's choice: "+cc);
-
-//     if(cc==hc){
-//         return "DRAW! play again..";
-//     }
-//     else if((cc=="rock" && hc=="paper") || (cc=="paper" && hc=="scissors") || (cc=="scissors" && hc=="rock")){
-//         humanScore++;
-//         return "Yay ! you win";
-//     }
-//     else{
-//         computerScore++;
-//         return "oh no, the computer wins this time..";
-//     }
-// }
-
 
 //5 games of rock-paper-scissors and final score display
 function playGame(){
